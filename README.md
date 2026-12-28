@@ -6,7 +6,8 @@
   <a href="#mixi-ai"><b>MIXI AI</b></a> &nbsp; · &nbsp;
   <a href="#app">Ứng dụng</a> &nbsp; · &nbsp;
   <a href="#source">Mã nguồn</a> &nbsp; · &nbsp;
-  <a href="#run">Chạy với Expo Go</a> &nbsp; · &nbsp;
+  <a href="#expo-go">Quét QR</a> &nbsp; · &nbsp;
+  <a href="#run">Cài đặt</a> &nbsp; · &nbsp;
   <a href="./AI/README.md">Tài liệu AI</a>
 </p>
 
@@ -15,6 +16,20 @@
 | Khám phá | Hỏi MIXI AI | Bàn cân AI | Phòng thử đồ A/B |
 |:---:|:---:|:---:|:---:|
 | ![Trang chủ và lối tắt mua sắm](mobile/docs/home.png) | ![Trò chuyện và mở sản phẩm được gợi ý](mobile/docs/chat.png) | ![So sánh hai mẫu áo sơ mi](mobile/docs/compare.png) | ![Đặt hai phương án mặc thử cạnh nhau](mobile/docs/try-on.png) |
+
+<a id="expo-go"></a>
+
+<h2 align="center">Mở MIXI bằng Expo Go</h2>
+
+<p align="center">
+  <a href="./mobile/docs/expo-go.png"><img src="./mobile/docs/expo-go.png" width="240" height="240" alt="Mã QR mở MIXI bằng Expo Go trên mạng nội bộ"></a>
+  <br>
+  <b>Expo SDK 58</b> &nbsp; · &nbsp; <code>exp://192.168.1.2:8081</code>
+</p>
+
+Kết nối điện thoại với cùng mạng nội bộ của máy chạy Expo. Trên Android, mở **Expo Go → Scan QR code**. Trên iPhone, dùng **Camera** quét mã rồi chọn mở bằng Expo Go.
+
+Mã này hoạt động khi máy ở địa chỉ trên đang chạy Expo. Nếu bạn dùng mạng khác hoặc IP đã đổi, hãy [chạy dự án trên máy của bạn](#run) và quét mã mới trong terminal.
 
 <a id="mixi-ai"></a>
 
