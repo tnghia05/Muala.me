@@ -1,0 +1,51 @@
+{
+  "expo": {
+    "name": "MIXI",
+    "slug": "muala-buyer",
+    "scheme": "muala",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "bundleIdentifier": "me.muala.buyer"
+    },
+    "android": {
+      "package": "me.muala.buyer",
+      "intentFilters": [
+        {
+          "action": "VIEW",
+          "autoVerify": true,
+          "data": [
+            {
+              "scheme": "https",
+              "host": "muala.me",
+              "pathPrefix": "/payments/sepay/return"
+            }
+          ],
+          "category": [
+            "BROWSABLE",
+            "DEFAULT"
+          ]
+        }
+      ]
+    },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Cho phép Muala chọn ảnh để tìm sản phẩm.",
+          "cameraPermission": "Cho phép Muala chụp ảnh để tìm sản phẩm.",
+          "microphonePermission": false
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Cho phép Muala dùng vị trí để chọn địa chỉ nhận hàng."
+        }
+      ]
+    ]
+  }
+}

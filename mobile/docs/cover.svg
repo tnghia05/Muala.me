@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="308" viewBox="0 0 1160 308" role="img" aria-labelledby="title desc">
+  <title id="title">Mualame · MIXI AI</title>
+  <desc id="desc">Mua sắm thời trang và làm đẹp cùng MIXI. Trợ lý robot giữa thẻ so sánh và túi mua sắm.</desc>
+  <defs>
+    <linearGradient id="sky" x2="1" y2=".32"><stop stop-color="#071B52"/><stop offset=".52" stop-color="#123DC2"/><stop offset="1" stop-color="#5340D6"/></linearGradient>
+    <linearGradient id="glass" x2=".8" y2="1"><stop stop-color="white"/><stop offset="1" stop-color="#B2D9FF"/></linearGradient>
+    <linearGradient id="face" x2=".2" y2="1"><stop stop-color="#102871"/><stop offset="1" stop-color="#051339"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#57E7FF" stop-opacity=".46"/><stop offset="1" stop-color="#748EFF" stop-opacity="0"/></radialGradient>
+    <clipPath id="bounds"><rect width="1160" height="308" rx="26"/></clipPath>
+    <path id="spark" d="M0 -14Q1 -2 14 0Q1 1 0 14Q-2 1 -14 0Q-1 -2 0 -14Z"/>
+  </defs>
+  <g clip-path="url(#bounds)">
+    <rect width="1160" height="308" fill="url(#sky)"/>
+    <circle cx="889" cy="152" r="302" fill="url(#glow)"/>
+    <path fill="#68CBFF" opacity=".12" d="M210 330Q498 325 791 93T1250 27V-30Q1063 -94 781 68T210 330Z"/>
+    <path fill="#ACB1FF" opacity=".18" d="M392 340C839 126 996 2 1234 161V235C913 -33 720 294 392 340Z"/>
+    <g fill="none" stroke="#BBEBFF" stroke-opacity=".34">
+      <path d="M297 315C648 296 810 -47 1073 -19M516 324Q981 5 1191 176"/>
+      <ellipse rx="273" ry="90" cx="897" cy="158" transform="rotate(-16 897 158)"/>
+      <circle cx="887" cy="145" r="142" stroke-opacity=".16"/>
+    </g>
+    <g font-family="Segoe UI,Arial,sans-serif">
+      <rect x="54" y="44" width="292" height="34" rx="17" fill="#fff" fill-opacity=".1" stroke="#C3E9FF" stroke-opacity=".36"/>
+      <circle cx="75" cy="61" r="4.5" fill="#68F6DE"/>
+      <text x="90" y="67" font-size="16" fill="#DAF3FF" font-weight="700" letter-spacing="2.2">MIXI AI  /  MOBILE SHOP</text>
+      <text x="49" y="166" fill="white" font-size="94" font-weight="800" letter-spacing="-4">Mualame<tspan fill="#FFD765">.</tspan></text>
+      <text x="55" y="218" fill="#E0F1FF" font-size="26" font-weight="500">Tìm bằng ảnh. So sánh. Thử đồ cùng AI.</text>
+      <path d="M56 258h79" stroke="#6EF4FF" stroke-linecap="round" stroke-width="5"/>
+      <path d="M149 258h14" stroke="#FFCA47" stroke-linecap="round" stroke-width="5"/>
+    </g>
+    <g transform="translate(887 145) rotate(8)">
+      <ellipse cy="111" rx="64" ry="10" fill="#0B2877" opacity=".27"/>
+      <g fill="url(#glass)" stroke="#EDF8FF" stroke-width="2">
+        <ellipse cy="53" rx="46" ry="40"/>
+        <ellipse cx="65" cy="53" rx="14" ry="24" transform="rotate(-32 65 53)"/>
+        <ellipse cx="-65" cy="53" rx="14" ry="24" transform="rotate(32 -65 53)"/>
+        <path d="M0 -42Q0 -72 14 -86" stroke="#96D7FF" stroke-width="6"/>
+        <circle cx="15" cy="-86" r="11" fill="#FFCB49"/>
+        <rect x="-89" y="-27" width="178" height="49" rx="20" fill="#72CEFF"/>
+        <rect x="-77" y="-61" width="154" height="112" rx="52"/>
+        <rect x="-63" y="-39" width="126" height="73" rx="35" fill="url(#face)" stroke="#69BDFF"/>
+      </g>
+      <g fill="none" stroke-linecap="round">
+        <path d="M-35 -1Q-26 -20 -16 -1M16 -1Q26 -20 35 -1M-8 10Q0 18 8 10" stroke="#75F7FF" stroke-width="6"/>
+        <path d="M-41 -18Q-35 -26 -18 -26" stroke="#4962B8" stroke-width="4"/>
+        <path d="M-13 62L0 73L13 62" stroke="#295EF3" stroke-width="7"/>
+      </g>
+    </g>
+    <g transform="translate(706 85) rotate(-12)">
+      <rect x="-38" y="-38" width="76" height="76" rx="20" fill="url(#glass)"/>
+      <path d="M-17 13V-2M0 13V-16M17 13V5" fill="none" stroke="#2B58DD" stroke-width="9" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(1051 214) rotate(14)">
+      <rect x="-41" y="-41" width="82" height="82" rx="23" fill="#FFCE55"/>
+      <path d="M-20 -9H20L23 22H-23ZM-9 -4V-13A9 9 0 0 1 9 -13V-4" fill="none" stroke="#142C85" stroke-linejoin="round" stroke-linecap="round" stroke-width="5"/>
+    </g>
+    <g fill="#FFF"><use href="#spark" x="1028" y="74"/><use href="#spark" x="744" y="234"/><circle cx="609" cy="80" r="3"/><circle cx="799" cy="53" r="3"/></g>
+    <use href="#spark" x="660" y="176" fill="#FFDE71"/>
+  </g>
+</svg>
